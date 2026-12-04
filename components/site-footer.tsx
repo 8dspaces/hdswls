@@ -54,7 +54,6 @@ export function SiteFooter(): React.JSX.Element {
             </p>
             <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
             <p>{siteConfig.domain}</p>
-            <p>{getLocalizedText(footerCopy.languageNote, locale)}</p>
           </div>
         </div>
       </div>

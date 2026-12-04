@@ -169,20 +169,6 @@ export function HomeContent(): React.JSX.Element {
         </div>
       </section>
 
-      <section className="kept section">
-        <div className="container">
-          <h2>{getLocalizedText(homeCopy.keptTitle, locale)}</h2>
-          <dl className="kept-rows">
-            {homeCopy.keptRows.map((row, index) => (
-              <div key={`kept-${index}`}>
-                <dt>{getLocalizedText(row.title, locale)}</dt>
-                <dd>{getLocalizedText(row.body, locale)}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
-
       <section className="close-band">
         <div className="container close-grid">
           <div>

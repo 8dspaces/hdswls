@@ -6,10 +6,11 @@ import { useEffect, useState } from "react";
 
 import { useLocale } from "@/components/locale-provider";
 import { navigationItems, siteConfig } from "@/data/site";
+import { getAssetPath } from "@/lib/asset-path";
 import { getLocalizedText } from "@/lib/locale";
 
 /**
- * 渲染站点顶部导航，采用左字标、右文字链接的安静栏式结构。
+ * 渲染站点顶部导航，左侧为公司标识与名称，右侧为导航、语言切换与移动端菜单。
  *
  * @returns 官网头部组件。
  */
@@ -24,21 +25,53 @@ export function SiteHeader(): React.JSX.Element {
 
   return (
     <header className="site-header">
-      <div className="container masthead-top">
-        <span className="masthead-spacer" aria-hidden="true" />
-        <Link href="/" className="wordmark" prefetch={false} aria-label="Hudson Wilson Living home">
-          Hudson Wilson Living
+      <div className="container nav-bar">
+        <Link
+          href="/"
+          className="brand"
+          prefetch={false}
+          aria-label="Hudson Wilson Living home"
+        >
+          <img
+            className="brand-logo"
+            src={getAssetPath("/logo.png")}
+            alt=""
+            width={40}
+            height={40}
+          />
+          <span className="wordmark">Hudson Wilson Living</span>
         </Link>
+
+        <nav className="nav-links" aria-label="Primary">
+          {navigationItems.map((item) => {
+            const isActive =
+              item.href === "/"
+                ? pathname === item.href
+                : pathname.startsWith(item.href);
+
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                prefetch={false}
+                className={isActive ? "nav-link is-active" : "nav-link"}
+                aria-current={isActive ? "page" : undefined}
+              >
+                {getLocalizedText(item.label, locale)}
+              </Link>
+            );
+          })}
+        </nav>
 
         <div className="nav-tools">
           <button
             type="button"
             className="language-button"
             onClick={() => setLocale(locale === "en" ? "zh" : "en")}
-            aria-label={
-              locale === "en" ? "Switch to Chinese" : "Switch to English"
-            }
           >
+            <span className="visually-hidden">
+              {locale === "en" ? "Switch to " : "切换到 "}
+            </span>
             {locale === "en" ? (
               <span lang="zh-CN">中文</span>
             ) : (
@@ -80,27 +113,6 @@ export function SiteHeader(): React.JSX.Element {
           </button>
         </div>
       </div>
-
-      <nav className="container masthead-nav" aria-label="Primary">
-        {navigationItems.map((item) => {
-          const isActive =
-            item.href === "/"
-              ? pathname === item.href
-              : pathname.startsWith(item.href);
-
-          return (
-            <Link
-              key={item.href}
-              href={item.href}
-              prefetch={false}
-              className={isActive ? "nav-link is-active" : "nav-link"}
-              aria-current={isActive ? "page" : undefined}
-            >
-              {getLocalizedText(item.label, locale)}
-            </Link>
-          );
-        })}
-      </nav>
 
       {isMenuOpen ? (
         <nav

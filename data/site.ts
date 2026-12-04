@@ -22,8 +22,8 @@ export const homeCopy = {
     zh: "为日常起居而选的物件。",
   },
   heroLede: {
-    en: "Five collections, thirty-nine pieces, described in English and Chinese.",
-    zh: "五大系列，三十九件单品，均配中英文描述。",
+    en: "Five collections for storage, open air, furniture, light, and the kitchen.",
+    zh: "五大系列，涵盖收纳、户外、家具、灯光与厨房。",
   },
   heroPrimary: { en: "Browse the collection", zh: "浏览全部产品" },
   heroSecondary: { en: "Trade enquiry", zh: "商务咨询" },
@@ -34,8 +34,8 @@ export const homeCopy = {
   },
   collectionsTitle: { en: "Five collections", zh: "五大系列" },
   collectionsNote: {
-    en: "Storage, open air, furniture, light, and the kitchen.",
-    zh: "收纳、户外、家具、灯光与厨房。",
+    en: "Five rooms of the house, five groups of objects.",
+    zh: "五个空间，五组物件。",
   },
   selectedTitle: { en: "Selected objects", zh: "精选单品" },
   selectedNote: {
@@ -46,50 +46,23 @@ export const homeCopy = {
     en: "The useful object first. The ornament can wait.",
     zh: "先用得上的物件，装饰可以稍后。",
   },
-  keptTitle: { en: "How the catalogue is kept", zh: "目录如何整理" },
-  keptRows: [
-    {
-      title: { en: "English and Chinese", zh: "中英文并列" },
-      body: {
-        en: "Every object carries two descriptions, written from the same material and use notes.",
-        zh: "每件单品都配两段描述，依据同一份材质与用途资料撰写。",
-      },
-    },
-    {
-      title: { en: "More than one view", zh: "多角度图片" },
-      body: {
-        en: "Each object is photographed from two or three angles.",
-        zh: "每件单品都提供两到三个角度的图片。",
-      },
-    },
-    {
-      title: { en: "The trade desk", zh: "商务对接" },
-      body: {
-        en: "Write to contact@hudsonwilsonliving.com with the object codes you need.",
-        zh: "请将所需产品编号发送至 contact@hudsonwilsonliving.com。",
-      },
-    },
-  ],
   closeTitle: { en: "Trade enquiries", zh: "商务咨询" },
   closeLede: {
-    en: "Send the object codes and the destination. We answer from this address.",
-    zh: "发送产品编号与目的地，我们将通过同一邮箱回复。",
+    en: "For the collection, a single object, or a wholesale order, write to us.",
+    zh: "如需了解系列、单件产品或批发合作，欢迎来信。",
   },
 };
 
 export const productsCopy = {
   title: { en: "The collection", zh: "产品系列" },
   lede: {
-    en: "Thirty-nine objects in five collections, with English and Chinese descriptions.",
-    zh: "五大系列，三十九件单品，均配中英文描述。",
+    en: "Thirty-nine objects in five collections for the everyday home.",
+    zh: "五大系列，三十九件单品，为日常家居而选。",
   },
   allLabel: { en: "All objects", zh: "全部产品" },
   objectCount: { en: "objects", zh: "件" },
   enquire: { en: "Enquire about this object", zh: "咨询此产品" },
   close: { en: "Close", zh: "关闭" },
-  categoryLabel: { en: "Collection", zh: "系列" },
-  codeLabel: { en: "Code", zh: "编号" },
-  viewLabel: { en: "View object", zh: "查看产品" },
   closeTitle: { en: "Need the full line list?", zh: "需要完整产品清单？" },
   closeLede: {
     en: "Write to the trade desk with the collections you need.",
@@ -100,54 +73,54 @@ export const productsCopy = {
 export const aboutCopy = {
   title: { en: "The house of Hudson Wilson", zh: "Hudson Wilson 之家" },
   lede: {
-    en: "A home and lifestyle catalogue for storage, outdoor living, furniture, lighting, and the kitchen.",
-    zh: "面向家居与生活方式的目录，覆盖收纳、户外、家具、灯具与厨房。",
+    en: "A home and lifestyle brand for storage, outdoor living, furniture, lighting, and the kitchen.",
+    zh: "面向家居与生活方式的品牌，覆盖收纳、户外、家具、灯具与厨房。",
   },
-  introTitle: { en: "A catalogue, kept slow", zh: "慢慢整理的目录" },
+  introTitle: { en: "A house, assembled slowly", zh: "慢慢搭建的家" },
   imageCaption: {
     en: "Light grey sintered stone, black steel.",
     zh: "浅灰岩板与黑色钢。",
   },
   introBody: [
     {
-      en: "Hudson Wilson Living gathers everyday objects and presents them plainly: what each one is made of, what it holds, and where it belongs.",
-      zh: "Hudson Wilson Living 收集日常物件，并以直接的方式呈现：材质是什么，能装什么，适合放在哪里。",
+      en: "Hudson Wilson Living brings together objects for the everyday home: storage, outdoor living, furniture, lighting, and the kitchen.",
+      zh: "Hudson Wilson Living 汇集日常家居物件，覆盖收纳、户外、家具、灯具与厨房。",
     },
     {
-      en: "The collection began with the parts of a home that do the quiet work: boxes, bins, racks, lamps, tables, and the tools that keep them in order.",
-      zh: "系列从家中那些安静工作的部分开始：收纳箱、垃圾桶、架子、灯具、桌子，以及让它们保持秩序的工具。",
+      en: "Our collection begins with the parts of a home that do the quiet work: the box, the rack, the lamp, the table.",
+      zh: "我们的系列从家中那些安静工作的部分开始：收纳箱、架子、灯具与桌子。",
     },
     {
-      en: "Every entry is written in English and Chinese, with two or three photographs of the object itself.",
-      zh: "每条产品信息都以中英文撰写，并附上两到三张产品实拍图。",
+      en: "We choose pieces for material, function, and the way they sit in a room.",
+      zh: "我们从材质、功能与空间感受出发挑选每一件产品。",
     },
   ],
-  holdsTitle: { en: "What the house holds", zh: "目录包含什么" },
+  holdsTitle: { en: "What we make", zh: "我们的产品" },
   holdsNote: {
     en: "Five groups, thirty-nine objects.",
     zh: "五个类别，三十九件单品。",
   },
-  chooseTitle: { en: "How objects are chosen", zh: "如何挑选物件" },
+  chooseTitle: { en: "What we look for", zh: "我们的选择标准" },
   chooseRows: [
     {
       title: { en: "Material", zh: "材质" },
       body: {
-        en: "A material that suits the job: PP and ABS for wet rooms, aluminium for folding, oak and sintered stone for the table.",
-        zh: "让材质对应用途：潮湿空间使用 PP 与 ABS，折叠件使用铝合金，餐桌使用橡木与岩板。",
+        en: "Materials that suit the room: durable plastics for wet spaces, aluminium for folding pieces, oak and stone for the table.",
+        zh: "让材质对应用途：潮湿空间使用耐用塑料，折叠件使用铝合金，餐桌使用橡木与岩板。",
       },
     },
     {
       title: { en: "Use", zh: "用途" },
       body: {
-        en: "A clear job, stated in the description, without a list of features the object does not have.",
-        zh: "用途写清楚，不罗列产品并不具备的功能。",
+        en: "A clear job, and nothing added that the object does not need.",
+        zh: "用途清楚，不添加产品并不需要的部分。",
       },
     },
     {
       title: { en: "Clarity", zh: "清晰" },
       body: {
-        en: "One name, one code, one set of photographs, and the same facts in both languages.",
-        zh: "一个名称、一个编号、一组图片，中英文信息保持一致。",
+        en: "A quiet shape that sits easily in a room.",
+        zh: "安静的形状，放进空间里自然合适。",
       },
     },
   ],
@@ -193,20 +166,15 @@ export const contactCopy = {
       },
     },
   ],
-  note: {
-    en: "There is no form on this page. Your email client opens with the address already filled in.",
-    zh: "本页不设表单，点击邮箱链接即可在邮件客户端中撰写。",
-  },
 };
 
 export const footerCopy = {
   tagline: {
-    en: "A home and lifestyle catalogue in English and Chinese.",
-    zh: "一份中英文并列的家居与生活目录。",
+    en: "A home and lifestyle brand for everyday living.",
+    zh: "面向日常生活的家居品牌。",
   },
   collectionHeading: { en: "Collection", zh: "产品系列" },
   houseHeading: { en: "House", zh: "关于" },
   contactHeading: { en: "Contact", zh: "联系" },
   legal: { en: "© 2026 Hudson Wilson Living", zh: "© 2026 Hudson Wilson Living" },
-  languageNote: { en: "English and Chinese", zh: "中英文" },
 };

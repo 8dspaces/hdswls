@@ -47,9 +47,6 @@ export function ContactContent(): React.JSX.Element {
                 </div>
               ))}
             </dl>
-            <p className="contact-note">
-              {getLocalizedText(contactCopy.note, locale)}
-            </p>
           </div>
         </div>
       </section>
