@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: "%s | Hudson Wilson Living",
   },
   description:
-    "A home and lifestyle catalogue of storage, outdoor living, furniture, lighting and small appliances, with English and Chinese descriptions.",
+    "A home and lifestyle brand for storage, outdoor living, furniture, lighting and small appliances.",
   applicationName: "Hudson Wilson Living",
   authors: [{ name: "Hudson Wilson Living" }],
   openGraph: {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     siteName: "Hudson Wilson Living",
     title: "Hudson Wilson Living | Home and lifestyle collection",
     description:
-      "Thirty-nine objects in five collections, described in English and Chinese.",
+      "Thirty-nine objects in five collections for the everyday home.",
     url: "https://hudsonwilsonliving.com",
   },
   alternates: {

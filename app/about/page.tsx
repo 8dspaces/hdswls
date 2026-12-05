@@ -5,7 +5,7 @@ import { AboutContent } from "@/components/about-content";
 export const metadata: Metadata = {
   title: "Our story",
   description:
-    "Hudson Wilson Living is a home and lifestyle catalogue for storage, outdoor living, furniture, lighting and the kitchen.",
+    "Hudson Wilson Living is a home and lifestyle brand for storage, outdoor living, furniture, lighting and the kitchen.",
 };
 
 /**

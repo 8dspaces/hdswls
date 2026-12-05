@@ -13,7 +13,7 @@ const aboutImage =
   products[0];
 
 /**
- * 渲染关于我们页面，说明品牌范围、目录结构与选品方式。
+ * 渲染关于我们页面，呈现品牌故事与产品类别。
  *
  * @returns 关于我们页面内容。
  */
@@ -25,7 +25,6 @@ export function AboutContent(): React.JSX.Element {
       <header className="page-head">
         <div className="container page-head-grid">
           <h1>{getLocalizedText(aboutCopy.title, locale)}</h1>
-          <p className="lead">{getLocalizedText(aboutCopy.lede, locale)}</p>
         </div>
       </header>
 
@@ -67,9 +66,6 @@ export function AboutContent(): React.JSX.Element {
         <div className="container">
           <div className="section-head">
             <h2>{getLocalizedText(aboutCopy.holdsTitle, locale)}</h2>
-            <p className="section-note">
-              {getLocalizedText(aboutCopy.holdsNote, locale)}
-            </p>
           </div>
 
           <dl className="holds-rows">
@@ -96,25 +92,10 @@ export function AboutContent(): React.JSX.Element {
         </div>
       </section>
 
-      <section className="choose section">
-        <div className="container">
-          <h2>{getLocalizedText(aboutCopy.chooseTitle, locale)}</h2>
-          <dl className="choose-rows">
-            {aboutCopy.chooseRows.map((row, index) => (
-              <div key={`choose-${index}`}>
-                <dt>{getLocalizedText(row.title, locale)}</dt>
-                <dd>{getLocalizedText(row.body, locale)}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
-
       <section className="close-band">
         <div className="container close-grid">
           <div>
             <h2>{getLocalizedText(aboutCopy.closeTitle, locale)}</h2>
-            <p>{getLocalizedText(aboutCopy.closeLede, locale)}</p>
           </div>
           <a className="close-email" href={`mailto:${siteConfig.email}`}>
             {siteConfig.email}

@@ -18,7 +18,7 @@ const heroProduct =
   products.find((product) => product.slug === "floor-lamp") ?? products[0];
 
 /**
- * 渲染首页内容：品牌首屏、五个系列、精选物件、品牌主张、目录说明与商务收口。
+ * 渲染首页内容：品牌首屏、五个系列、精选物件、品牌主张与商务收口。
  *
  * @returns 首页内容。
  */
@@ -31,9 +31,6 @@ export function HomeContent(): React.JSX.Element {
         <div className="container hero-grid">
           <div className="hero-copy">
             <h1>{getLocalizedText(homeCopy.heroTitle, locale)}</h1>
-            <p className="lead">
-              {getLocalizedText(homeCopy.heroLede, locale)}
-            </p>
             <div className="hero-actions">
               <Link className="btn" href="/products" prefetch={false}>
                 {getLocalizedText(homeCopy.heroPrimary, locale)}
@@ -70,9 +67,6 @@ export function HomeContent(): React.JSX.Element {
         <div className="container">
           <div className="section-head">
             <h2>{getLocalizedText(homeCopy.collectionsTitle, locale)}</h2>
-            <p className="section-note">
-              {getLocalizedText(homeCopy.collectionsNote, locale)}
-            </p>
           </div>
 
           <div className="strip-rail">
@@ -109,9 +103,6 @@ export function HomeContent(): React.JSX.Element {
         <div className="container">
           <div className="section-head">
             <h2>{getLocalizedText(homeCopy.selectedTitle, locale)}</h2>
-            <p className="section-note">
-              {getLocalizedText(homeCopy.selectedNote, locale)}
-            </p>
           </div>
 
           <div className="selected-grid">
@@ -173,7 +164,6 @@ export function HomeContent(): React.JSX.Element {
         <div className="container close-grid">
           <div>
             <h2>{getLocalizedText(homeCopy.closeTitle, locale)}</h2>
-            <p>{getLocalizedText(homeCopy.closeLede, locale)}</p>
           </div>
           <a className="close-email" href={`mailto:${siteConfig.email}`}>
             {siteConfig.email}

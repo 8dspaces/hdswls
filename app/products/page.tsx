@@ -5,7 +5,7 @@ import { ProductsContent } from "@/components/products-content";
 export const metadata: Metadata = {
   title: "The collection",
   description:
-    "Browse thirty-nine objects across storage, outdoor living, furniture, lighting and small appliances, with English and Chinese descriptions.",
+    "Storage, outdoor living, furniture, lighting and small appliances from Hudson Wilson Living.",
 };
 
 /**

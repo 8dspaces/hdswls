@@ -18,7 +18,6 @@ export function ProductsContent(): React.JSX.Element {
       <header className="page-head">
         <div className="container page-head-grid">
           <h1>{getLocalizedText(productsCopy.title, locale)}</h1>
-          <p className="lead">{getLocalizedText(productsCopy.lede, locale)}</p>
         </div>
       </header>
 
@@ -32,7 +31,6 @@ export function ProductsContent(): React.JSX.Element {
         <div className="container close-grid">
           <div>
             <h2>{getLocalizedText(productsCopy.closeTitle, locale)}</h2>
-            <p>{getLocalizedText(productsCopy.closeLede, locale)}</p>
           </div>
           <a className="close-email" href={`mailto:${siteConfig.email}`}>
             {siteConfig.email}
