@@ -16,6 +16,21 @@ export const navigationItems: Array<{ href: string; label: LocalizedText }> = [
   { href: "/contact", label: { en: "Trade desk", zh: "商务" } },
 ];
 
+/** 首页轮播图，按展示顺序排列。 */
+export const heroSlides: Array<{ image: string; label: LocalizedText }> = [
+  { image: "/images/01.webp", label: { en: "Guest room", zh: "客房" } },
+  { image: "/images/02.webp", label: { en: "Bedroom", zh: "卧室" } },
+  { image: "/images/03.webp", label: { en: "Dining room", zh: "餐厅" } },
+  { image: "/images/04.webp", label: { en: "Living room", zh: "客厅" } },
+];
+
+/** 各内页页头横幅图片。 */
+export const pageHeadImages = {
+  collection: "/images/collection.webp",
+  story: "/images/story.webp",
+  tradeDesk: "/images/trade-desk.webp",
+};
+
 export const homeCopy = {
   heroTitle: {
     en: "Objects for the way you live.",
@@ -23,11 +38,12 @@ export const homeCopy = {
   },
   heroPrimary: { en: "Browse the collection", zh: "浏览全部产品" },
   heroSecondary: { en: "Trade enquiry", zh: "商务咨询" },
-  heroCaptionName: { en: "Floor Lamp", zh: "落地灯" },
-  heroCaptionMeta: {
-    en: "Black steel and linen. HW-024",
-    zh: "黑色钢与亚麻。HW-024",
-  },
+  carouselLabel: { en: "Featured rooms", zh: "品牌空间" },
+  carouselPause: { en: "Pause slideshow", zh: "暂停轮播" },
+  carouselPlay: { en: "Play slideshow", zh: "播放轮播" },
+  carouselPrevious: { en: "Previous image", zh: "上一张" },
+  carouselNext: { en: "Next image", zh: "下一张" },
+  carouselTarget: { en: "Go to image", zh: "切换图片" },
   collectionsTitle: { en: "Five collections", zh: "五大系列" },
   selectedTitle: { en: "Selected objects", zh: "精选单品" },
   statement: {

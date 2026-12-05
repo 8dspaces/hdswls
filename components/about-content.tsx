@@ -4,16 +4,12 @@ import Link from "next/link";
 
 import { useLocale } from "@/components/locale-provider";
 import { categories, products } from "@/data/products";
-import { aboutCopy, siteConfig, unitCopy } from "@/data/site";
+import { aboutCopy, pageHeadImages, siteConfig, unitCopy } from "@/data/site";
 import { getAssetPath, getResponsiveImage } from "@/lib/asset-path";
 import { getLocalizedText } from "@/lib/locale";
 
 const aboutImage =
   products.find((product) => product.slug === "dining-table-and-chairs") ??
-  products[0];
-
-const headerImage =
-  products.find((product) => product.slug === "upholstered-bed-frame") ??
   products[0];
 
 /**
@@ -26,14 +22,17 @@ export function AboutContent(): React.JSX.Element {
 
   return (
     <>
-      <header
-        className="page-head"
-        style={
-          {
-            "--page-image": `url(${getAssetPath(headerImage.images[0])})`,
-          } as React.CSSProperties
-        }
-      >
+      <header className="page-head">
+        <div className="page-head-media" aria-hidden="true">
+          <img
+            src={getAssetPath(pageHeadImages.story)}
+            alt=""
+            width={1920}
+            height={1440}
+            fetchPriority="high"
+            decoding="async"
+          />
+        </div>
         <div className="container page-head-grid">
           <h1>{getLocalizedText(aboutCopy.title, locale)}</h1>
         </div>

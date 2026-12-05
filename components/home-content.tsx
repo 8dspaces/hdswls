@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 
+import { HeroCarousel } from "@/components/hero-carousel";
 import { useLocale } from "@/components/locale-provider";
 import { categories, products } from "@/data/products";
 import { homeCopy, siteConfig, unitCopy } from "@/data/site";
@@ -14,9 +15,6 @@ const selectedSlugs = [
   "glass-pendant-light",
 ];
 
-const heroProduct =
-  products.find((product) => product.slug === "floor-lamp") ?? products[0];
-
 /**
  * 渲染首页内容：品牌首屏、五个系列、精选物件、品牌主张与商务收口。
  *
@@ -27,43 +25,7 @@ export function HomeContent(): React.JSX.Element {
 
   return (
     <>
-      <section className="hero">
-        <div className="container hero-grid">
-          <div className="hero-copy">
-            <h1>{getLocalizedText(homeCopy.heroTitle, locale)}</h1>
-            <div className="hero-actions">
-              <Link className="btn" href="/products" prefetch={false}>
-                {getLocalizedText(homeCopy.heroPrimary, locale)}
-              </Link>
-              <Link className="text-link" href="/contact" prefetch={false}>
-                {getLocalizedText(homeCopy.heroSecondary, locale)}
-              </Link>
-            </div>
-          </div>
-
-          <figure className="hero-visual">
-            <div className="print-frame">
-              <img
-                {...getResponsiveImage(heroProduct.images[0])}
-                alt=""
-                width={900}
-                height={900}
-                sizes="(max-width: 60rem) 90vw, 520px"
-                fetchPriority="high"
-                decoding="async"
-              />
-            </div>
-            <figcaption className="wall-label">
-              <span className="wall-label-name">
-                {getLocalizedText(homeCopy.heroCaptionName, locale)}
-              </span>
-              <span className="wall-label-meta">
-                {getLocalizedText(homeCopy.heroCaptionMeta, locale)}
-              </span>
-            </figcaption>
-          </figure>
-        </div>
-      </section>
+      <HeroCarousel />
 
       <section className="collections section">
         <div className="container">
