@@ -99,9 +99,9 @@ export const products: Product[] = [
       "zh": "家庭储物箱，采用半透明磨砂 PP 塑料材质，灰白色加固边框，大容量设计，带可折叠盖、隐藏式侧边提手与加固铰链。箱体结构稳固，可堆叠收纳，节省衣柜与家居空间；半透明盒身便于快速识别内部物品。适合存放衣物、棉被、玩具、书籍、杂物等，适用于卧室、衣柜、客厅、书房等多种居家场景。"
     },
     "images": [
-      "/images/catalog/stackable-storage-box/01.jpeg",
-      "/images/catalog/stackable-storage-box/02.jpeg",
-      "/images/catalog/stackable-storage-box/03.jpeg"
+      "/images/catalog/stackable-storage-box/01.webp",
+      "/images/catalog/stackable-storage-box/02.webp",
+      "/images/catalog/stackable-storage-box/03.webp"
     ]
   },
   {
@@ -121,9 +121,9 @@ export const products: Product[] = [
       "zh": "家用脚踏式垃圾桶，采用优质哑光塑料材质，外观简约圆润，适合现代家居环境。配备缓降翻盖，开合安静；脚踏式开关无需手部接触，使用更卫生。桶身带可拆卸内桶，方便清理垃圾袋与日常清洗；隐藏式提手设计，移动轻松。适合放置于客厅、卧室、厨房、卫生间等空间。"
     },
     "images": [
-      "/images/catalog/pedal-trash-bin/01.jpeg",
-      "/images/catalog/pedal-trash-bin/02.jpeg",
-      "/images/catalog/pedal-trash-bin/03.jpeg"
+      "/images/catalog/pedal-trash-bin/01.webp",
+      "/images/catalog/pedal-trash-bin/02.webp",
+      "/images/catalog/pedal-trash-bin/03.webp"
     ]
   },
   {
@@ -143,9 +143,9 @@ export const products: Product[] = [
       "zh": "家用可折叠脏衣篓，采用轻便耐磨的牛津布材质，大容量袋身设计，适合收纳换洗衣物、毛巾与家居杂物。上方双提手搬运方便，细金属支架支撑袋口，取用衣物更顺手；底部带加固衬片，放置更稳固。不用时可折叠收纳，节省衣柜、浴室和阳台空间。适用于浴室、卧室、洗衣区及酒店客房。"
     },
     "images": [
-      "/images/catalog/foldable-laundry-basket/01.jpeg",
-      "/images/catalog/foldable-laundry-basket/02.jpeg",
-      "/images/catalog/foldable-laundry-basket/03.jpeg"
+      "/images/catalog/foldable-laundry-basket/01.webp",
+      "/images/catalog/foldable-laundry-basket/02.webp",
+      "/images/catalog/foldable-laundry-basket/03.webp"
     ]
   },
   {
@@ -165,9 +165,9 @@ export const products: Product[] = [
       "zh": "家用衣架与挂钩组合，采用哑光塑料主体与金属挂钩结构，宽肩圆弧衣架设计，可减少衣物肩部变形。顶部金属挂钩支持 360° 旋转，取挂更顺手；下方集成挂扣与横向挂钩，可同时悬挂领带、围巾、包包、腰带和小物件。衣架边缘圆润，结实耐用，适合衣柜、衣帽间、玄关和卧室使用。"
     },
     "images": [
-      "/images/catalog/hanger-and-hook-set/01.jpeg",
-      "/images/catalog/hanger-and-hook-set/02.jpeg",
-      "/images/catalog/hanger-and-hook-set/03.jpeg"
+      "/images/catalog/hanger-and-hook-set/01.webp",
+      "/images/catalog/hanger-and-hook-set/02.webp",
+      "/images/catalog/hanger-and-hook-set/03.webp"
     ]
   },
   {
@@ -187,9 +187,9 @@ export const products: Product[] = [
       "zh": "家用多层鞋架，采用哑光塑料搁板与细金属管支架组合，结构简约稳固。开放式分层设计，收纳鞋子一目了然，方便取放；每层搁板平整承重，适合放置运动鞋、拖鞋、皮鞋和儿童鞋。底部带防滑脚垫，放置更稳定；可根据需要扩展层架，适合玄关、鞋柜、卧室和阳台使用。"
     },
     "images": [
-      "/images/catalog/multi-layer-shoe-rack/01.jpeg",
-      "/images/catalog/multi-layer-shoe-rack/02.jpeg",
-      "/images/catalog/multi-layer-shoe-rack/03.jpeg"
+      "/images/catalog/multi-layer-shoe-rack/01.webp",
+      "/images/catalog/multi-layer-shoe-rack/02.webp",
+      "/images/catalog/multi-layer-shoe-rack/03.webp"
     ]
   },
   {
@@ -209,9 +209,9 @@ export const products: Product[] = [
       "zh": "浴室置物架，采用优质 ABS 塑料材质，防水防潮，适合浴室潮湿环境。双层开放式设计，上层可放置洗发水、沐浴露、护肤瓶等洗护用品，下层可收纳毛巾、香皂和小物件。镂空沥水底托便于排水，圆角护栏防止物品滑落；免打孔背胶安装，粘贴牢固，不伤墙面。适合浴室、卫生间、洗手台和淋浴区使用。"
     },
     "images": [
-      "/images/catalog/bathroom-shelf/01.jpeg",
-      "/images/catalog/bathroom-shelf/02.jpeg",
-      "/images/catalog/bathroom-shelf/03.jpeg"
+      "/images/catalog/bathroom-shelf/01.webp",
+      "/images/catalog/bathroom-shelf/02.webp",
+      "/images/catalog/bathroom-shelf/03.webp"
     ]
   },
   {
@@ -231,9 +231,9 @@ export const products: Product[] = [
       "zh": "家用清洁工具套装，包含平板拖把、扫把、簸箕及多用途刷子，适用于日常地面、桌面、缝隙和卫生间清洁。拖把采用超细纤维拖布，吸水去污能力强；扫把刷毛密集，清扫灰尘碎屑更彻底；簸箕带圆角铲口，贴合地面更干净；长短柄刷子分别适合缝隙、墙面、地面和角落清洁。工具杆身多为可伸缩或轻质结构，握持顺手，收纳后不占空间。"
     },
     "images": [
-      "/images/catalog/cleaning-tool-set/01.jpeg",
-      "/images/catalog/cleaning-tool-set/02.jpeg",
-      "/images/catalog/cleaning-tool-set/03.jpeg"
+      "/images/catalog/cleaning-tool-set/01.webp",
+      "/images/catalog/cleaning-tool-set/02.webp",
+      "/images/catalog/cleaning-tool-set/03.webp"
     ]
   },
   {
@@ -253,9 +253,9 @@ export const products: Product[] = [
       "zh": "户外露营折叠椅，采用加厚牛津布椅面与铝合金支架，结实耐用，适合露营、野餐、庭院、阳台和户外休闲使用。加宽座面配合低背弧形椅背，坐感舒适；交叉折叠结构操作简单，展开迅速，折叠后体积小巧，便于携带和存放。椅脚带防滑脚垫，放置更稳定；顶部织带提手方便拎取。"
     },
     "images": [
-      "/images/catalog/camping-folding-chair/01.jpeg",
-      "/images/catalog/camping-folding-chair/02.jpeg",
-      "/images/catalog/camping-folding-chair/03.jpeg"
+      "/images/catalog/camping-folding-chair/01.webp",
+      "/images/catalog/camping-folding-chair/02.webp",
+      "/images/catalog/camping-folding-chair/03.webp"
     ]
   },
   {
@@ -275,9 +275,9 @@ export const products: Product[] = [
       "zh": "户外野餐桌，采用防水桌面与铝合金支架，适合露营、野餐、庭院、阳台和户外休闲使用。矩形桌面提供充足摆放空间，圆润边角使用更安全；交叉桌腿结构稳固，带锁扣调节和防滑脚垫，放置更可靠。折叠操作简单，展开迅速，折叠后体积小巧，便于车载携带与存放。"
     },
     "images": [
-      "/images/catalog/picnic-table/01.jpeg",
-      "/images/catalog/picnic-table/02.jpeg",
-      "/images/catalog/picnic-table/03.jpeg"
+      "/images/catalog/picnic-table/01.webp",
+      "/images/catalog/picnic-table/02.webp",
+      "/images/catalog/picnic-table/03.webp"
     ]
   },
   {
@@ -297,9 +297,9 @@ export const products: Product[] = [
       "zh": "户外野餐垫 / 防潮垫，采用防水耐磨面料，适合露营、野餐、沙滩、公园、庭院和家庭休闲使用。展开后面积充足，可用于铺垫餐食、休息和儿童活动；表面易清洁，防潮层可减少地面湿气。四角带固定挂环，可配合地钉固定；边缘包边结实，提升耐用性。折叠后体积小巧，可装入同色收纳袋，便于携带和存放。"
     },
     "images": [
-      "/images/catalog/picnic-mat/01.jpeg",
-      "/images/catalog/picnic-mat/02.jpeg",
-      "/images/catalog/picnic-mat/03.jpeg"
+      "/images/catalog/picnic-mat/01.webp",
+      "/images/catalog/picnic-mat/02.webp",
+      "/images/catalog/picnic-mat/03.webp"
     ]
   },
   {
@@ -319,9 +319,9 @@ export const products: Product[] = [
       "zh": "户外露营帐篷，采用防水外帐与透气内帐组合，适合家庭露营、自驾露营、公园休闲和轻量户外使用。双层结构可减少雨水与湿气影响，内帐透气网纱有助于空气流通；铝合金支架稳固轻便，搭建操作较简单。拱形门洞出入方便，四角带固定挂点、防风绳和地钉，提升抗风稳定性；折叠后可装入收纳袋，便于车载携带。"
     },
     "images": [
-      "/images/catalog/camping-tent/01.jpeg",
-      "/images/catalog/camping-tent/02.jpeg",
-      "/images/catalog/camping-tent/03.jpeg"
+      "/images/catalog/camping-tent/01.webp",
+      "/images/catalog/camping-tent/02.webp",
+      "/images/catalog/camping-tent/03.webp"
     ]
   },
   {
@@ -341,9 +341,9 @@ export const products: Product[] = [
       "zh": "非电动园艺工具套装，适合家庭花园、阳台、庭院和室内盆栽养护。套装包含园艺铲、园艺叉、修枝剪、园艺剪、松土耙等手工具，可用于铲土、翻土、松土、修剪枝条、整理盆栽和庭院维护。工具采用金属工作头与防滑手柄，握持顺手，操作省力；部分工具带加固连接处，提升耐用性。配套收纳袋便于分类存放和携带，收纳后不占空间。"
     },
     "images": [
-      "/images/catalog/garden-tool-set/01.jpeg",
-      "/images/catalog/garden-tool-set/02.jpeg",
-      "/images/catalog/garden-tool-set/03.jpeg"
+      "/images/catalog/garden-tool-set/01.webp",
+      "/images/catalog/garden-tool-set/02.webp",
+      "/images/catalog/garden-tool-set/03.webp"
     ]
   },
   {
@@ -363,9 +363,9 @@ export const products: Product[] = [
       "zh": "户外烧烤架，采用不锈钢烤网与金属支架，适合露营、野餐、庭院、阳台和家庭户外烧烤使用。矩形烤网提供充足烧烤面积，可放置烤串、蔬菜、肉类和烤盘；炭槽位于下方，便于放置木炭与调节炭火。交叉桌腿结构稳固，带锁扣固定和防滑脚垫，使用更安心。折叠操作简单，展开迅速，折叠后体积小巧，便于车载携带和存放。"
     },
     "images": [
-      "/images/catalog/bbq-grill/01.jpeg",
-      "/images/catalog/bbq-grill/02.jpeg",
-      "/images/catalog/bbq-grill/03.jpeg"
+      "/images/catalog/bbq-grill/01.webp",
+      "/images/catalog/bbq-grill/02.webp",
+      "/images/catalog/bbq-grill/03.webp"
     ]
   },
   {
@@ -385,9 +385,9 @@ export const products: Product[] = [
       "zh": "现代简约双人沙发，采用耐磨布艺面料，触感细腻，适合客厅、卧室、公寓和小户型空间使用。圆润扶手配合高回弹坐垫，坐感舒适；低矮靠背线条简洁，视觉轻盈。沙发结构稳固，坐垫承托性好，部分款式带隐藏式收纳空间，方便收纳毛毯、抱枕和日常小物。沙发脚结实稳定，整体易搭配不同家居风格。"
     },
     "images": [
-      "/images/catalog/two-seater-sofa/01.jpeg",
-      "/images/catalog/two-seater-sofa/02.jpeg",
-      "/images/catalog/two-seater-sofa/03.jpeg"
+      "/images/catalog/two-seater-sofa/01.webp",
+      "/images/catalog/two-seater-sofa/02.webp",
+      "/images/catalog/two-seater-sofa/03.webp"
     ]
   },
   {
@@ -407,9 +407,9 @@ export const products: Product[] = [
       "zh": "现代简约茶几，采用深灰色仿石纹桌面与黑色金属框架，适合客厅、公寓、小户型和办公接待区使用。长方形桌面宽敞平整，可放置茶具、书本、杯具和小型摆件；双层开放结构提供额外收纳空间，便于整理遥控器、杂志和日常小物。圆角设计使用更安全，金属框架稳固耐用，细桌腿与横梁连接提升整体承重。外观简洁，易搭配沙发、电视柜和不同家居风格。"
     },
     "images": [
-      "/images/catalog/coffee-table/01.jpeg",
-      "/images/catalog/coffee-table/02.jpeg",
-      "/images/catalog/coffee-table/03.jpeg"
+      "/images/catalog/coffee-table/01.webp",
+      "/images/catalog/coffee-table/02.webp",
+      "/images/catalog/coffee-table/03.webp"
     ]
   },
   {
@@ -429,9 +429,9 @@ export const products: Product[] = [
       "zh": "现代简约餐桌椅套装，采用浅灰哑光岩板桌面，纹理自然、耐磨防刮、易清洁，搭配稳固黑色金属桌腿。餐椅为米白色软包靠背与坐垫，填充饱满，坐感舒适，圆角细节更安全。整套风格简洁百搭，适合家庭餐厅、公寓、民宿及咖啡馆使用。"
     },
     "images": [
-      "/images/catalog/dining-table-and-chairs/01.jpeg",
-      "/images/catalog/dining-table-and-chairs/02.jpeg",
-      "/images/catalog/dining-table-and-chairs/03.jpeg"
+      "/images/catalog/dining-table-and-chairs/01.webp",
+      "/images/catalog/dining-table-and-chairs/02.webp",
+      "/images/catalog/dining-table-and-chairs/03.webp"
     ]
   },
   {
@@ -451,9 +451,9 @@ export const products: Product[] = [
       "zh": "现代舒适型床垫，采用亲肤针织面料，柔软透气，表面绗缝饱满，贴合身体曲线。内部支撑结构稳固，回弹适中，边缘围边整齐，久睡不易塌陷。适合卧室、公寓、民宿及酒店客房使用。"
     },
     "images": [
-      "/images/catalog/mattress/01.jpeg",
-      "/images/catalog/mattress/02.jpeg",
-      "/images/catalog/mattress/03.jpeg"
+      "/images/catalog/mattress/01.webp",
+      "/images/catalog/mattress/02.webp",
+      "/images/catalog/mattress/03.webp"
     ]
   },
   {
@@ -473,9 +473,9 @@ export const products: Product[] = [
       "zh": "现代简约软包床架，采用米白色仿皮面料，触感细腻，床头饱满绗缝，靠背舒适。床架结构稳固，床侧低矮，视觉轻盈，黑色细金属床脚提升离地感。圆角设计减少碰撞，适合卧室、公寓、民宿与酒店客房使用。"
     },
     "images": [
-      "/images/catalog/upholstered-bed-frame/01.jpeg",
-      "/images/catalog/upholstered-bed-frame/02.jpeg",
-      "/images/catalog/upholstered-bed-frame/03.jpeg"
+      "/images/catalog/upholstered-bed-frame/01.webp",
+      "/images/catalog/upholstered-bed-frame/02.webp",
+      "/images/catalog/upholstered-bed-frame/03.webp"
     ]
   },
   {
@@ -495,9 +495,9 @@ export const products: Product[] = [
       "zh": "现代人体工学办公椅，采用高靠背透气网布，久坐清爽不闷热；曲面靠背贴合腰背，灰色海绵坐垫柔软支撑。配备可调扶手、静音滚轮与五爪底座，移动顺滑，结构稳固，适合办公室、书房、会议区和居家办公使用。"
     },
     "images": [
-      "/images/catalog/ergonomic-office-chair/01.jpeg",
-      "/images/catalog/ergonomic-office-chair/02.jpeg",
-      "/images/catalog/ergonomic-office-chair/03.jpeg"
+      "/images/catalog/ergonomic-office-chair/01.webp",
+      "/images/catalog/ergonomic-office-chair/02.webp",
+      "/images/catalog/ergonomic-office-chair/03.webp"
     ]
   },
   {
@@ -517,9 +517,9 @@ export const products: Product[] = [
       "zh": "现代简约储物柜，采用浅橡木色木纹柜门与哑光黑色金属框架，隐藏式拉手简洁利落。柜内空间充足，可收纳书籍、摆件、餐具及日常杂物，适合客厅、玄关、书房和办公区域使用。柜体结构稳固，底部离地设计便于清洁。"
     },
     "images": [
-      "/images/catalog/storage-cabinet/01.jpeg",
-      "/images/catalog/storage-cabinet/02.jpeg",
-      "/images/catalog/storage-cabinet/03.jpeg"
+      "/images/catalog/storage-cabinet/01.webp",
+      "/images/catalog/storage-cabinet/02.webp",
+      "/images/catalog/storage-cabinet/03.webp"
     ]
   },
   {
@@ -539,9 +539,9 @@ export const products: Product[] = [
       "zh": "现代简约电视柜，采用浅橡木色木纹柜门与哑光黑色金属框架，长低矮比例，视觉轻盈。隐藏式拉手简洁利落，柜内空间充足，可收纳影音设备、线材、书籍与日常杂物，适合客厅、公寓和民宿使用。底部离地设计便于清洁，整体风格百搭。"
     },
     "images": [
-      "/images/catalog/tv-cabinet/01.jpeg",
-      "/images/catalog/tv-cabinet/02.jpeg",
-      "/images/catalog/tv-cabinet/03.jpeg"
+      "/images/catalog/tv-cabinet/01.webp",
+      "/images/catalog/tv-cabinet/02.webp",
+      "/images/catalog/tv-cabinet/03.webp"
     ]
   },
   {
@@ -561,9 +561,9 @@ export const products: Product[] = [
       "zh": "现代圆角方形 LED 吸顶灯，采用超薄贴顶设计，白色磨砂发光面搭配哑光白窄边框，外观简洁百搭。灯光柔和均匀，暖白光舒适不刺眼，适合客厅、卧室、书房、玄关、过道及办公空间使用。节能 LED 光源，安装方便，长期使用更省电。"
     },
     "images": [
-      "/images/catalog/led-ceiling-light/01.jpeg",
-      "/images/catalog/led-ceiling-light/02.jpeg",
-      "/images/catalog/led-ceiling-light/03.jpeg"
+      "/images/catalog/led-ceiling-light/01.webp",
+      "/images/catalog/led-ceiling-light/02.webp",
+      "/images/catalog/led-ceiling-light/03.webp"
     ]
   },
   {
@@ -583,9 +583,9 @@ export const products: Product[] = [
       "zh": "现代简约 LED 台灯，采用哑光白外观，圆形底座稳固简洁，灯臂可调节角度，矩形灯罩输出柔和均匀光线。适合阅读、学习、办公与桌面照明使用，造型轻薄百搭，易于融入卧室、书房和工作区。"
     },
     "images": [
-      "/images/catalog/led-desk-lamp/01.jpeg",
-      "/images/catalog/led-desk-lamp/02.jpeg",
-      "/images/catalog/led-desk-lamp/03.jpeg"
+      "/images/catalog/led-desk-lamp/01.webp",
+      "/images/catalog/led-desk-lamp/02.webp",
+      "/images/catalog/led-desk-lamp/03.webp"
     ]
   },
   {
@@ -605,9 +605,9 @@ export const products: Product[] = [
       "zh": "现代简约落地灯，采用黑色细杆灯体与哑光黑圆形底座，结构稳固、线条轻盈。圆柱形亚麻布艺灯罩透光柔和，暖白光营造舒适氛围，适合客厅、卧室、书房、民宿和酒店空间使用。外观百搭，可作为主照明补充或氛围装饰。"
     },
     "images": [
-      "/images/catalog/floor-lamp/01.jpeg",
-      "/images/catalog/floor-lamp/02.jpeg",
-      "/images/catalog/floor-lamp/03.jpeg"
+      "/images/catalog/floor-lamp/01.webp",
+      "/images/catalog/floor-lamp/02.webp",
+      "/images/catalog/floor-lamp/03.webp"
     ]
   },
   {
@@ -627,9 +627,9 @@ export const products: Product[] = [
       "zh": "现代简约壁灯，采用椭圆形哑光白灯罩与简洁金属背板，外观圆润干净。灯光柔和均匀，暖白光适合走廊、卧室、客厅、浴室辅助照明及酒店空间使用。贴墙安装节省空间，风格百搭，兼具照明与装饰效果。"
     },
     "images": [
-      "/images/catalog/wall-lamp/01.jpeg",
-      "/images/catalog/wall-lamp/02.jpeg",
-      "/images/catalog/wall-lamp/03.jpeg"
+      "/images/catalog/wall-lamp/01.webp",
+      "/images/catalog/wall-lamp/02.webp",
+      "/images/catalog/wall-lamp/03.webp"
     ]
   },
   {
@@ -649,9 +649,9 @@ export const products: Product[] = [
       "zh": "现代简约单头玻璃吊灯，采用透明圆柱形玻璃灯罩与哑光黑金属配件，线条干净利落。暖白光透过玻璃形成柔和透光效果，适合餐厅、吧台、玄关、卧室、民宿和酒店空间使用。安装高度可调，造型百搭，兼具照明与装饰性。"
     },
     "images": [
-      "/images/catalog/glass-pendant-light/01.jpeg",
-      "/images/catalog/glass-pendant-light/02.jpeg",
-      "/images/catalog/glass-pendant-light/03.jpeg"
+      "/images/catalog/glass-pendant-light/01.webp",
+      "/images/catalog/glass-pendant-light/02.webp",
+      "/images/catalog/glass-pendant-light/03.webp"
     ]
   },
   {
@@ -671,9 +671,9 @@ export const products: Product[] = [
       "zh": "现代简约装饰灯串，采用黑色细线体与透明圆形灯珠，暖白光柔和温馨。灯珠间距均匀，线体柔软易造型，适合卧室、客厅、阳台、庭院、节日派对、民宿和商业橱窗装饰使用。可根据空间需求灵活缠绕、悬挂或平铺布置。"
     },
     "images": [
-      "/images/catalog/decorative-string-light/01.jpeg",
-      "/images/catalog/decorative-string-light/02.jpeg",
-      "/images/catalog/decorative-string-light/03.jpeg"
+      "/images/catalog/decorative-string-light/01.webp",
+      "/images/catalog/decorative-string-light/02.webp",
+      "/images/catalog/decorative-string-light/03.webp"
     ]
   },
   {
@@ -693,9 +693,9 @@ export const products: Product[] = [
       "zh": "现代简约云朵造型小夜灯，采用白色软胶外壳，圆润可爱，表面细腻柔和。暖白光均匀透出，光线舒适不刺眼，适合卧室、儿童房、床头、夜起照明和氛围装饰使用。体积轻巧，摆放方便，可作为温馨家居小物或礼品。"
     },
     "images": [
-      "/images/catalog/cloud-night-light/01.jpeg",
-      "/images/catalog/cloud-night-light/02.jpeg",
-      "/images/catalog/cloud-night-light/03.jpeg"
+      "/images/catalog/cloud-night-light/01.webp",
+      "/images/catalog/cloud-night-light/02.webp",
+      "/images/catalog/cloud-night-light/03.webp"
     ]
   },
   {
@@ -715,9 +715,9 @@ export const products: Product[] = [
       "zh": "现代户外庭院灯，采用黑色哑光金属灯体与透明玻璃灯罩，结构简洁坚固。顶部防雨封盖与底部法兰盘安装设计，适合庭院、花园、步道、露台、小区园区和别墅户外照明使用。暖白光营造舒适庭院氛围，兼具照明、导向与装饰效果。"
     },
     "images": [
-      "/images/catalog/outdoor-garden-light/01.jpeg",
-      "/images/catalog/outdoor-garden-light/02.jpeg",
-      "/images/catalog/outdoor-garden-light/03.jpeg"
+      "/images/catalog/outdoor-garden-light/01.webp",
+      "/images/catalog/outdoor-garden-light/02.webp",
+      "/images/catalog/outdoor-garden-light/03.webp"
     ]
   },
   {
@@ -737,9 +737,9 @@ export const products: Product[] = [
       "zh": "本产品为灯具配套安装配件，包含灯罩支架骨架与灯杆安装支架，适用于吊灯、台灯、壁灯、落地灯及部分户外照明设备的安装、维修与改装。支架采用碳钢材质制作，表面经喷塑处理，结构稳固，安装孔位规整，便于灯具装配与替换使用。"
     },
     "images": [
-      "/images/catalog/lighting-fixture-accessories/01.jpeg",
-      "/images/catalog/lighting-fixture-accessories/02.jpeg",
-      "/images/catalog/lighting-fixture-accessories/03.jpeg"
+      "/images/catalog/lighting-fixture-accessories/01.webp",
+      "/images/catalog/lighting-fixture-accessories/02.webp",
+      "/images/catalog/lighting-fixture-accessories/03.webp"
     ]
   },
   {
@@ -759,9 +759,9 @@ export const products: Product[] = [
       "zh": "本产品为家用快速电水壶，采用透明耐热玻璃壶体，搭配不锈钢连接件、黑色隔热手柄与上盖，适合日常烧水、泡茶、冲饮等使用。壶体加热速度快，操作简单，手柄握持舒适，结构便于清洁，适合家庭、办公及厨房场景使用。"
     },
     "images": [
-      "/images/catalog/glass-electric-kettle/01.jpeg",
-      "/images/catalog/glass-electric-kettle/02.jpeg",
-      "/images/catalog/glass-electric-kettle/03.jpeg"
+      "/images/catalog/glass-electric-kettle/01.webp",
+      "/images/catalog/glass-electric-kettle/02.webp",
+      "/images/catalog/glass-electric-kettle/03.webp"
     ]
   },
   {
@@ -781,9 +781,9 @@ export const products: Product[] = [
       "zh": "本产品为家用空气炸锅，采用抽屉式炸篮设计，适合加热、烘烤、炸制多种食材，日常烹饪方便快捷。产品操作界面简洁，内胆与炸篮便于清洁，适合家庭厨房使用。"
     },
     "images": [
-      "/images/catalog/air-fryer/01.jpeg",
-      "/images/catalog/air-fryer/02.jpeg",
-      "/images/catalog/air-fryer/03.jpeg"
+      "/images/catalog/air-fryer/01.webp",
+      "/images/catalog/air-fryer/02.webp",
+      "/images/catalog/air-fryer/03.webp"
     ]
   },
   {
@@ -803,8 +803,8 @@ export const products: Product[] = [
       "zh": "本产品为家用卧式吸尘器，采用低重心机身与滚轮设计，移动方便，适合地面、地毯、沙发缝隙及室内日常清洁。产品吸尘接口清晰，操作结构简洁，能够帮助清理灰尘、碎屑和常见家居污染物。"
     },
     "images": [
-      "/images/catalog/canister-vacuum-cleaner/01.jpeg",
-      "/images/catalog/canister-vacuum-cleaner/02.jpeg"
+      "/images/catalog/canister-vacuum-cleaner/01.webp",
+      "/images/catalog/canister-vacuum-cleaner/02.webp"
     ]
   },
   {
@@ -824,9 +824,9 @@ export const products: Product[] = [
       "zh": "本产品为家用落地式电风扇，采用圆形网罩、扇叶、可调支杆与稳定底座设计，适合家庭、办公室等室内场景使用。产品操作简单，风力送风范围稳定，可用于日常通风、降温及空气循环。"
     },
     "images": [
-      "/images/catalog/pedestal-fan/01.jpeg",
-      "/images/catalog/pedestal-fan/02.jpeg",
-      "/images/catalog/pedestal-fan/03.jpeg"
+      "/images/catalog/pedestal-fan/01.webp",
+      "/images/catalog/pedestal-fan/02.webp",
+      "/images/catalog/pedestal-fan/03.webp"
     ]
   },
   {
@@ -846,9 +846,9 @@ export const products: Product[] = [
       "zh": "本产品为家用加湿器，采用圆润圆柱机身与顶部水箱设计，操作和加水方便。产品可增加室内空气湿度，缓解干燥环境带来的不适，适合卧室、客厅、办公室等室内空间使用。"
     },
     "images": [
-      "/images/catalog/humidifier/01.jpeg",
-      "/images/catalog/humidifier/02.jpeg",
-      "/images/catalog/humidifier/03.jpeg"
+      "/images/catalog/humidifier/01.webp",
+      "/images/catalog/humidifier/02.webp",
+      "/images/catalog/humidifier/03.webp"
     ]
   },
   {
@@ -868,9 +868,9 @@ export const products: Product[] = [
       "zh": "本产品为家用电吹风，采用简约机身、出风口与一体化手柄设计，适合日常干发、造型和整理头发。产品操作方便，风力输出稳定，可满足家庭日常护发与造型需求。"
     },
     "images": [
-      "/images/catalog/hair-dryer/01.jpeg",
-      "/images/catalog/hair-dryer/02.jpeg",
-      "/images/catalog/hair-dryer/03.jpeg"
+      "/images/catalog/hair-dryer/01.webp",
+      "/images/catalog/hair-dryer/02.webp",
+      "/images/catalog/hair-dryer/03.webp"
     ]
   },
   {
@@ -890,9 +890,9 @@ export const products: Product[] = [
       "zh": "本产品为家用电熨斗，采用白色简约机身、黑色手柄与金属熨烫底板，适合衣物日常熨烫。产品操作方便，底板接触面平整，可帮助减少衣物褶皱，适合家庭衣橱整理和衣物护理。"
     },
     "images": [
-      "/images/catalog/electric-iron/01.jpeg",
-      "/images/catalog/electric-iron/02.jpeg",
-      "/images/catalog/electric-iron/03.jpeg"
+      "/images/catalog/electric-iron/01.webp",
+      "/images/catalog/electric-iron/02.webp",
+      "/images/catalog/electric-iron/03.webp"
     ]
   },
   {
@@ -912,9 +912,9 @@ export const products: Product[] = [
       "zh": "本产品为家用烤面包机，采用双槽烘烤结构，适合烘烤吐司面包等切片食品。产品操作简单，便于早餐制作，适合家庭厨房使用。"
     },
     "images": [
-      "/images/catalog/toaster/01.jpeg",
-      "/images/catalog/toaster/02.jpeg",
-      "/images/catalog/toaster/03.jpeg"
+      "/images/catalog/toaster/01.webp",
+      "/images/catalog/toaster/02.webp",
+      "/images/catalog/toaster/03.webp"
     ]
   },
   {
@@ -934,9 +934,9 @@ export const products: Product[] = [
       "zh": "本产品为家用咖啡机，采用现代机身设计，配备冲煮手柄、出水口、接液托盘和操作面板，适合制作浓缩咖啡及相关咖啡饮品。产品结构清晰，操作方便，适合家庭厨房、办公室等室内场景使用。"
     },
     "images": [
-      "/images/catalog/coffee-machine/01.jpeg",
-      "/images/catalog/coffee-machine/02.jpeg",
-      "/images/catalog/coffee-machine/03.jpeg"
+      "/images/catalog/coffee-machine/01.webp",
+      "/images/catalog/coffee-machine/02.webp",
+      "/images/catalog/coffee-machine/03.webp"
     ]
   }
 ];

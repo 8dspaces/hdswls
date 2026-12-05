@@ -10,7 +10,7 @@ import {
   type Product,
 } from "@/data/products";
 import { productsCopy, siteConfig } from "@/data/site";
-import { getAssetPath } from "@/lib/asset-path";
+import { getCompactImage, getResponsiveImage } from "@/lib/asset-path";
 import { getLocalizedText } from "@/lib/locale";
 
 type CategoryFilter = CategoryId | "all";
@@ -196,12 +196,14 @@ export function ProductCatalog(): React.JSX.Element {
             >
               <span className="object-frame">
                 <img
-                  src={getAssetPath(product.images[0])}
+                  {...getResponsiveImage(product.images[0])}
                   alt=""
-                  width={1024}
-                  height={1024}
+                  width={900}
+                  height={900}
+                  sizes="(max-width: 40rem) 100vw, (max-width: 60rem) 50vw, 380px"
                   loading={index < 3 ? "eager" : "lazy"}
                   fetchPriority={index === 0 ? "high" : undefined}
+                  decoding="async"
                 />
               </span>
               <span className="wall-label">
@@ -233,10 +235,12 @@ export function ProductCatalog(): React.JSX.Element {
             <div className="dialog-visual">
               <div className="dialog-main-image">
                 <img
-                  src={getAssetPath(activeProduct.images[activeImage])}
+                  {...getResponsiveImage(activeProduct.images[activeImage])}
                   alt=""
-                  width={1024}
-                  height={1024}
+                  width={900}
+                  height={900}
+                  sizes="(max-width: 60rem) 90vw, 640px"
+                  decoding="async"
                 />
               </div>
               <div className="dialog-thumbs">
@@ -250,11 +254,12 @@ export function ProductCatalog(): React.JSX.Element {
                     onClick={() => setActiveImage(index)}
                   >
                     <img
-                      src={getAssetPath(image)}
+                      src={getCompactImage(image)}
                       alt=""
-                      width={1024}
-                      height={1024}
+                      width={480}
+                      height={480}
                       loading="lazy"
+                      decoding="async"
                     />
                   </button>
                 ))}

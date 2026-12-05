@@ -1,8 +1,13 @@
 "use client";
 
 import { useLocale } from "@/components/locale-provider";
+import { products } from "@/data/products";
 import { contactCopy, siteConfig } from "@/data/site";
+import { getAssetPath } from "@/lib/asset-path";
 import { getLocalizedText } from "@/lib/locale";
+
+const headerImage =
+  products.find((product) => product.slug === "coffee-machine") ?? products[0];
 
 /**
  * 渲染联系我们页面，以商务邮箱为核心。
@@ -14,7 +19,14 @@ export function ContactContent(): React.JSX.Element {
 
   return (
     <>
-      <header className="page-head">
+      <header
+        className="page-head"
+        style={
+          {
+            "--page-image": `url(${getAssetPath(headerImage.images[0])})`,
+          } as React.CSSProperties
+        }
+      >
         <div className="container page-head-grid">
           <h1>{getLocalizedText(contactCopy.title, locale)}</h1>
         </div>

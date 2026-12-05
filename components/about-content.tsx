@@ -5,11 +5,15 @@ import Link from "next/link";
 import { useLocale } from "@/components/locale-provider";
 import { categories, products } from "@/data/products";
 import { aboutCopy, siteConfig, unitCopy } from "@/data/site";
-import { getAssetPath } from "@/lib/asset-path";
+import { getAssetPath, getResponsiveImage } from "@/lib/asset-path";
 import { getLocalizedText } from "@/lib/locale";
 
 const aboutImage =
   products.find((product) => product.slug === "dining-table-and-chairs") ??
+  products[0];
+
+const headerImage =
+  products.find((product) => product.slug === "upholstered-bed-frame") ??
   products[0];
 
 /**
@@ -22,7 +26,14 @@ export function AboutContent(): React.JSX.Element {
 
   return (
     <>
-      <header className="page-head">
+      <header
+        className="page-head"
+        style={
+          {
+            "--page-image": `url(${getAssetPath(headerImage.images[0])})`,
+          } as React.CSSProperties
+        }
+      >
         <div className="container page-head-grid">
           <h1>{getLocalizedText(aboutCopy.title, locale)}</h1>
         </div>
@@ -42,11 +53,13 @@ export function AboutContent(): React.JSX.Element {
           <figure className="split-visual">
             <div className="print-frame">
               <img
-                src={getAssetPath(aboutImage.images[0])}
+                {...getResponsiveImage(aboutImage.images[0])}
                 alt=""
-                width={1024}
-                height={1024}
+                width={900}
+                height={900}
+                sizes="(max-width: 60rem) 90vw, 520px"
                 loading="lazy"
+                decoding="async"
               />
             </div>
             <figcaption className="wall-label">

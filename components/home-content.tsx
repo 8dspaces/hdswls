@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useLocale } from "@/components/locale-provider";
 import { categories, products } from "@/data/products";
 import { homeCopy, siteConfig, unitCopy } from "@/data/site";
-import { getAssetPath } from "@/lib/asset-path";
+import { getResponsiveImage } from "@/lib/asset-path";
 import { getLocalizedText } from "@/lib/locale";
 
 const selectedSlugs = [
@@ -44,11 +44,13 @@ export function HomeContent(): React.JSX.Element {
           <figure className="hero-visual">
             <div className="print-frame">
               <img
-                src={getAssetPath(heroProduct.images[0])}
+                {...getResponsiveImage(heroProduct.images[0])}
                 alt=""
-                width={1024}
-                height={1024}
+                width={900}
+                height={900}
+                sizes="(max-width: 60rem) 90vw, 520px"
                 fetchPriority="high"
+                decoding="async"
               />
             </div>
             <figcaption className="wall-label">
@@ -126,11 +128,13 @@ export function HomeContent(): React.JSX.Element {
                 >
                   <span className="object-frame">
                     <img
-                      src={getAssetPath(product.images[0])}
+                      {...getResponsiveImage(product.images[0])}
                       alt=""
-                      width={1024}
-                      height={1024}
+                      width={900}
+                      height={900}
+                      sizes="(max-width: 40rem) 100vw, (max-width: 60rem) 50vw, 400px"
                       loading="lazy"
+                      decoding="async"
                     />
                   </span>
                   <span className="wall-label">
