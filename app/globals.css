@@ -158,7 +158,7 @@ img {
 .hero-carousel {
   position: relative;
   isolation: isolate;
-  height: clamp(500px, calc(100svh - var(--header-height)), 780px);
+  height: clamp(420px, calc(85svh - var(--header-height)), 640px);
   overflow: hidden;
   background: var(--color-ink);
   color: var(--color-paper);
@@ -690,15 +690,19 @@ img {
   position: relative;
   display: flex;
   align-items: flex-end;
-  min-height: clamp(300px, 30vw, 440px);
+  min-height: clamp(140px, 13vw, 170px);
   overflow: hidden;
   border-bottom: var(--rule-hair) solid var(--color-rule);
-  background: var(--color-paper-2);
+  background: var(--color-paper);
 }
 
 .page-head-media {
   position: absolute;
-  inset: 0;
+  inset-block: 0;
+  right: 0;
+  width: min(46%, 680px);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 16%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 16%);
 }
 
 .page-head-media img {
@@ -708,24 +712,11 @@ img {
   object-position: center;
 }
 
-.page-head::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    90deg,
-    var(--color-paper) 0%,
-    color-mix(in oklab, var(--color-paper) 92%, transparent) 34%,
-    color-mix(in oklab, var(--color-paper) 18%, transparent) 72%,
-    transparent 100%
-  );
-  pointer-events: none;
-}
-
 .page-head-grid {
   position: relative;
   z-index: 1;
-  padding-block: var(--space-2xl);
+  padding-block: var(--space-lg);
+  padding-right: calc(46% + var(--space-xl));
 }
 
 .page-head h1 {
@@ -1225,7 +1216,7 @@ img {
   }
 
   .hero-carousel {
-    height: clamp(440px, calc(100svh - var(--header-height)), 680px);
+    height: clamp(380px, calc(78svh - var(--header-height)), 540px);
   }
 
   .hero-carousel-inner {
@@ -1341,20 +1332,22 @@ img {
   }
 
   .page-head {
-    min-height: clamp(240px, 52vw, 340px);
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
   }
 
-  .page-head::after {
-    background: linear-gradient(
-      180deg,
-      color-mix(in oklab, var(--color-paper) 10%, transparent) 0%,
-      color-mix(in oklab, var(--color-paper) 78%, transparent) 56%,
-      var(--color-paper) 100%
-    );
+  .page-head-media {
+    position: static;
+    width: 100%;
+    height: clamp(88px, 27vw, 140px);
+    mask-image: none;
+    -webkit-mask-image: none;
   }
 
   .page-head-grid {
-    padding-block: var(--space-xl) var(--space-lg);
+    padding-block: var(--space-md) var(--space-sm);
+    padding-right: var(--gutter);
   }
 
   .close-email {
