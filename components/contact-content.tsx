@@ -39,6 +39,14 @@ export function ContactContent(): React.JSX.Element {
               {siteConfig.email}
             </a>
             <p className="letter-domain">{siteConfig.domain}</p>
+            <div className="letter-address">
+              <p className="letter-address-label">
+                {getLocalizedText(contactCopy.addressHeading, locale)}
+              </p>
+              <address className="letter-address-text">
+                {getLocalizedText(siteConfig.address, locale)}
+              </address>
+            </div>
           </div>
         </div>
       </section>

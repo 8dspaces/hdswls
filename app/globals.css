@@ -471,7 +471,6 @@ img {
 
 .strip-name {
   writing-mode: vertical-rl;
-  transform: rotate(180deg);
   margin-top: auto;
   margin-bottom: auto;
   font-family: var(--font-display);
@@ -1052,6 +1051,29 @@ img {
   color: var(--color-muted);
 }
 
+.letter-address {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-md);
+  border-top: var(--rule-hair) solid var(--color-card-edge);
+}
+
+.letter-address-label {
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.letter-address-text {
+  display: block;
+  margin-top: var(--space-sm);
+  max-width: 40ch;
+  font-style: normal;
+  font-size: var(--text-md);
+  line-height: 1.65;
+  color: var(--color-ink-2);
+}
+
 /* Footer */
 
 .site-footer {
@@ -1111,6 +1133,14 @@ img {
   font-size: var(--text-sm);
   line-height: 1.6;
   color: var(--color-paper-3) !important;
+}
+
+.footer-address {
+  max-width: 32ch;
+  font-style: normal;
+  font-size: var(--text-xs);
+  line-height: 1.65;
+  color: var(--color-paper-3);
 }
 
 .footer-column a:hover {

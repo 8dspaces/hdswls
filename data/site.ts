@@ -4,6 +4,10 @@ export const siteConfig = {
   name: "Hudson Wilson Living",
   domain: "hudsonwilsonliving.com",
   email: "contact@hudsonwilsonliving.com",
+  address: {
+    en: "Room 903, 9/F, Cameron Commercial Centre, 458-468 Hennessy Road, Causeway Bay, Hong Kong",
+    zh: "香港铜锣湾轩尼诗道458-468号嘉伦商业中心9楼903室",
+  } satisfies LocalizedText,
 };
 
 export const unitCopy = {
@@ -90,6 +94,7 @@ export const aboutCopy = {
 export const contactCopy = {
   title: { en: "Trade enquiries", zh: "商务咨询" },
   emailHeading: { en: "Write to the trade desk", zh: "联系商务邮箱" },
+  addressHeading: { en: "Office", zh: "办公地址" },
 };
 
 export const footerCopy = {
