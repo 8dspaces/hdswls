@@ -5,7 +5,7 @@ export interface LocalizedText {
   zh: string;
 }
 
-export type CategoryId = "storage" | "outdoor" | "furniture" | "lighting" | "appliances";
+export type CategoryId = "storage" | "outdoor" | "furniture" | "lighting" | "appliances" | "kitchen";
 
 export interface Category {
   id: CategoryId;
@@ -77,6 +77,17 @@ export const categories: Category[] = [
     "descriptor": {
       "en": "Kettle, air fryer, vacuum, fan, humidifier, hair dryer, iron, toaster and coffee machine.",
       "zh": "电水壶、空气炸锅、吸尘器、风扇、加湿器、电吹风、熨斗、烤面包机与咖啡机。"
+    }
+  },
+  {
+    "id": "kitchen",
+    "name": {
+      "en": "Kitchen and dining",
+      "zh": "厨房与餐桌"
+    },
+    "descriptor": {
+      "en": "Cookware, tableware, drinkware, cutlery, kitchen tools and kitchen storage for the working kitchen.",
+      "zh": "锅具、餐具、水具、刀叉、厨房工具与厨房收纳，服务于日常烹饪与餐桌。"
     }
   }
 ];
@@ -478,28 +489,7 @@ export const products: Product[] = [
       "/images/catalog/upholstered-bed-frame/03.webp"
     ]
   },
-  {
-    "slug": "ergonomic-office-chair",
-    "code": "HW-019",
-    "category": "furniture",
-    "name": {
-      "en": "Ergonomic Office Chair",
-      "zh": "人体工学办公椅"
-    },
-    "summary": {
-      "en": "A mesh-back chair with adjustable armrests and silent casters.",
-      "zh": "透气高靠背网布办公椅，可调扶手与静音滚轮。"
-    },
-    "description": {
-      "en": "Modern ergonomic office chair with a breathable high-back mesh backrest for cool sitting comfort. The curved backrest supports the lower back, while the grey foam cushion offers soft yet steady seating. It features adjustable armrests, silent casters and a five-point base for smooth mobility and stable support, ideal for offices, study rooms, meeting areas and home working.",
-      "zh": "现代人体工学办公椅，采用高靠背透气网布，久坐清爽不闷热；曲面靠背贴合腰背，灰色海绵坐垫柔软支撑。配备可调扶手、静音滚轮与五爪底座，移动顺滑，结构稳固，适合办公室、书房、会议区和居家办公使用。"
-    },
-    "images": [
-      "/images/catalog/ergonomic-office-chair/01.webp",
-      "/images/catalog/ergonomic-office-chair/02.webp",
-      "/images/catalog/ergonomic-office-chair/03.webp"
-    ]
-  },
+
   {
     "slug": "storage-cabinet",
     "code": "HW-020",
@@ -542,6 +532,28 @@ export const products: Product[] = [
       "/images/catalog/tv-cabinet/01.webp",
       "/images/catalog/tv-cabinet/02.webp",
       "/images/catalog/tv-cabinet/03.webp"
+    ]
+  },
+  {
+    "slug": "dining-chair",
+    "code": "HW-040",
+    "category": "furniture",
+    "name": {
+      "en": "Dining Chair",
+      "zh": "餐椅"
+    },
+    "summary": {
+      "en": "A moulded PP seat and back on solid beech legs with a metal brace.",
+      "zh": "PP 一体成型座背，榉木实木椅腿与金属加固支架。"
+    },
+    "description": {
+      "en": "Dining chair with a one-piece PP seat and back, solid beech legs and a metal reinforcement bracket. The ergonomic curved back provides comfortable support, while the smooth, dirt-resistant surface is easy to wipe clean. Solid wood legs keep the chair stable under load, assembly is simple, and the versatile style suits dining rooms, studies and cafés. Made from odour-free, environmentally friendly materials; suitable as a dining chair, desk chair, meeting chair or occasional side chair.",
+      "zh": "餐椅采用 PP 一体成型座背，搭配榉木实木椅腿与金属加固支架。人体工学弧形靠背提供舒适支撑，表面光滑耐脏，擦拭打理简单；实木腿稳固承重，组装简易，风格百搭，适合餐厅、书房与咖啡厅使用。材质无异味、环保，可用作家用餐椅、书桌椅、洽谈椅与休闲边椅。"
+    },
+    "images": [
+      "/images/catalog/dining-chair/01.webp",
+      "/images/catalog/dining-chair/02.webp",
+      "/images/catalog/dining-chair/03.webp"
     ]
   },
   {
@@ -937,6 +949,138 @@ export const products: Product[] = [
       "/images/catalog/coffee-machine/01.webp",
       "/images/catalog/coffee-machine/02.webp",
       "/images/catalog/coffee-machine/03.webp"
+    ]
+  },
+  {
+    "slug": "cookware-set",
+    "code": "HW-041",
+    "category": "kitchen",
+    "name": {
+      "en": "Cookware Set",
+      "zh": "锅具套装"
+    },
+    "summary": {
+      "en": "A stainless steel set with stockpot, saucepan, frying pan and milk pot.",
+      "zh": "含汤锅、炖锅、煎锅与奶锅的不锈钢锅具套装。"
+    },
+    "description": {
+      "en": "Modern household cookware set includes a stockpot, saucepan, frying pan and milk pot, suitable for frying, sautéing, boiling, stewing and braising. The stainless steel body delivers even heat distribution, while the heat-resistant handles and transparent glass lids offer comfortable grip and clear cooking visibility. The coordinated set is practical and easy to organize for home kitchens, apartments, homestays and hotels.",
+      "zh": "现代家用锅具套装，包含汤锅、炖锅、煎锅和奶锅，适合日常煎、炒、炖、煮、焖等多种烹饪需求。锅体采用不锈钢材质，导热均匀，搭配隔热手柄与透明玻璃锅盖，握持舒适，便于观察烹饪状态。套装款式统一，收纳整齐，适合家庭厨房、公寓、民宿及酒店使用。"
+    },
+    "images": [
+      "/images/catalog/cookware-set/01.webp",
+      "/images/catalog/cookware-set/02.webp",
+      "/images/catalog/cookware-set/03.webp"
+    ]
+  },
+  {
+    "slug": "ceramic-tableware-set",
+    "code": "HW-042",
+    "category": "kitchen",
+    "name": {
+      "en": "Ceramic Tableware Set",
+      "zh": "白瓷餐具套装"
+    },
+    "summary": {
+      "en": "A white porcelain set of bowls, plates and dishes with a smooth glaze.",
+      "zh": "含碗、盘、碟的白瓷餐具套装，釉面细腻。"
+    },
+    "description": {
+      "en": "Modern minimalist white ceramic tableware set includes bowls, plates and dishes, suitable for daily meals, gatherings, hotel table settings and homestay kitchens. The porcelain body is clean white with a smooth glaze and rounded edges. The simple and versatile design matches various table styles, while the practical set is easy to store and ideal for both home and commercial use.",
+      "zh": "现代简约白瓷餐具套装，包含碗、盘、碟等多种器型，适合日常用餐、聚餐、酒店摆台及民宿厨房配置。瓷体洁白温润，釉面细腻，边缘圆润，器型简洁百搭，可与多种餐桌风格搭配。套装收纳方便，实用性强，是家庭餐桌与商业空间的常用餐具组合。"
+    },
+    "images": [
+      "/images/catalog/ceramic-tableware-set/01.webp",
+      "/images/catalog/ceramic-tableware-set/02.webp",
+      "/images/catalog/ceramic-tableware-set/03.webp"
+    ]
+  },
+  {
+    "slug": "tritan-drinkware-set",
+    "code": "HW-043",
+    "category": "kitchen",
+    "name": {
+      "en": "Tritan Drinkware Set",
+      "zh": "Tritan 饮水器具套装"
+    },
+    "summary": {
+      "en": "A sports bottle, travel tumbler and cup in clear Tritan with silicone seals.",
+      "zh": "含运动水瓶、随行杯与水杯的 Tritan 套装，配硅胶密封圈。"
+    },
+    "description": {
+      "en": "Modern minimalist Tritan drinkware set includes a sports water bottle, a travel tumbler and a drinking cup, suitable for daily commuting, office work, fitness, outdoor activities and home use. The clear and lightweight body is paired with a silicone sealing ring and a non-slip protective sleeve for comfortable grip and easy portability. The simple and versatile design meets daily drinking, hydration and travel needs.",
+      "zh": "现代简约 Tritan 饮水器具套装，包含运动水瓶、随行杯和水杯，适合日常通勤、办公、健身、户外出行及家庭使用。杯身通透轻盈，搭配硅胶密封圈与防滑杯底保护套，握持舒适，便于携带。器型简洁百搭，可满足饮水、运动补水和日常随行需求。"
+    },
+    "images": [
+      "/images/catalog/tritan-drinkware-set/01.webp",
+      "/images/catalog/tritan-drinkware-set/02.webp",
+      "/images/catalog/tritan-drinkware-set/03.webp"
+    ]
+  },
+  {
+    "slug": "multi-tier-kitchen-rack",
+    "code": "HW-044",
+    "category": "kitchen",
+    "name": {
+      "en": "Multi-tier Kitchen Rack",
+      "zh": "多层厨房收纳架"
+    },
+    "summary": {
+      "en": "A metal frame with wood-grain shelves for condiments, pots and appliances.",
+      "zh": "金属框架配木纹层板，分类收纳调料、锅具与小家电。"
+    },
+    "description": {
+      "en": "Modern multi-tier kitchen storage rack with a metal frame and wood-grain shelves, offering a stable structure and ample storage space. The layered design helps organize condiment bottles, cups, pots, small appliances and kitchen accessories in categories. Easy to assemble and versatile in style, it is suitable for kitchens, dining rooms, living rooms and storage areas.",
+      "zh": "现代多层厨房收纳架，采用金属框架与木纹置物层板，结构稳固，容量充足。多层设计可分类收纳调料瓶、杯具、锅具、小家电与厨房用品，帮助整理台面空间。安装方便，外观简约百搭，适合厨房、餐厅、客厅及储物区使用。"
+    },
+    "images": [
+      "/images/catalog/multi-tier-kitchen-rack/01.webp",
+      "/images/catalog/multi-tier-kitchen-rack/02.webp",
+      "/images/catalog/multi-tier-kitchen-rack/03.webp"
+    ]
+  },
+  {
+    "slug": "kitchen-tool-set",
+    "code": "HW-045",
+    "category": "kitchen",
+    "name": {
+      "en": "Kitchen Tool Set",
+      "zh": "厨房工具套装"
+    },
+    "summary": {
+      "en": "Turner, slotted turner, whisk, ladle and rice paddle with silicone heads.",
+      "zh": "含锅铲、漏铲、打蛋器、汤勺与饭勺的硅胶厨具套装。"
+    },
+    "description": {
+      "en": "Modern kitchen hand tool set includes turner, slotted turner, whisk, soup ladle and rice paddle, suitable for daily cooking tasks such as frying, stirring, serving and mixing. The food-contact silicone heads are flexible, durable and gentle on cookware, while the comfortable handles with hanging holes allow easy storage. The coordinated set is ideal for home kitchens, apartments and homestays.",
+      "zh": "现代厨房小工具套装，包含锅铲、漏铲、打蛋器、汤勺和饭勺，适合翻炒、煎烤、搅拌、盛汤和盛饭等日常烹饪操作。工具头采用食品接触级硅胶材质，柔韧耐用，不易划伤锅具；手柄握持舒适，带挂孔设计，方便收纳。套装款式统一，适合家庭厨房、公寓和民宿使用。"
+    },
+    "images": [
+      "/images/catalog/kitchen-tool-set/01.webp",
+      "/images/catalog/kitchen-tool-set/02.webp",
+      "/images/catalog/kitchen-tool-set/03.webp"
+    ]
+  },
+  {
+    "slug": "stainless-steel-cutlery-set",
+    "code": "HW-046",
+    "category": "kitchen",
+    "name": {
+      "en": "Stainless Steel Cutlery Set",
+      "zh": "不锈钢餐具套装"
+    },
+    "summary": {
+      "en": "Dinner knife, fork, soup spoon and teaspoon with smoothly polished edges.",
+      "zh": "含西餐刀、餐叉、汤勺与茶勺的不锈钢餐具套装。"
+    },
+    "description": {
+      "en": "Modern stainless steel cutlery set includes dinner knife, fork, soup spoon and teaspoon, suitable for family meals, restaurant table settings, hotels and homestays. Made of stainless steel with a refined surface and smoothly polished edges, the cutlery is comfortable to hold and easy to clean. The minimalist and versatile design matches various dinnerware and table styles.",
+      "zh": "现代不锈钢刀叉勺餐具套装，包含西餐刀、餐叉、汤勺和茶勺，适合家庭用餐、餐厅摆台、酒店及民宿使用。整体采用不锈钢材质，表面细腻，边缘抛光圆润，握持顺手，清洗方便。款式简约百搭，可搭配多种餐盘与桌面风格。"
+    },
+    "images": [
+      "/images/catalog/stainless-steel-cutlery-set/01.webp",
+      "/images/catalog/stainless-steel-cutlery-set/02.webp",
+      "/images/catalog/stainless-steel-cutlery-set/03.webp"
     ]
   }
 ];

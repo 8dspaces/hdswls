@@ -5,7 +5,7 @@ import { HomeContent } from "@/components/home-content";
 export const metadata: Metadata = {
   title: "Objects for the way you live",
   description:
-    "Five collections and thirty-nine home objects, from storage and outdoor living to furniture, lighting and small appliances.",
+    "Six collections and forty-six home objects, from storage and outdoor living to furniture, lighting, small appliances and the kitchen.",
 };
 
 /**

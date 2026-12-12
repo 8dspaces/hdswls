@@ -1,7 +1,7 @@
 /* Hallmark · shape: catalogue with a strip rail · genre: editorial · theme: Atelier (deal 3/3, seed hudson-wilson-living-home-da66·63663412·2026-12-04·r0) · job: buy · draw: seed
- * hero: Settled · nav: a left brand with the house logo, the three text links and the language pair right · footer: dark mast, the wordmark over three link columns · imagery: the brand's own product photographs, two or three views per object · signature: the five collections hang as sample strips from a rail, each with its stain and count
+ * hero: Settled · nav: a left brand with the house logo, the three text links and the language pair right · footer: dark mast, the wordmark over three link columns · imagery: the brand's own product photographs, two or three views per object · signature: the six collections hang as sample strips from a rail, each with its stain and count
  * axes: light/roman-serif/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: H, a product index can read as a list; the five collections hang on a rail with their counts and stains, so the first screen after the hero has a shape. */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: H, a product index can read as a list; the six collections hang on a rail with their counts and stains, so the first screen after the hero has a shape. */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -514,6 +514,10 @@ img {
 
 .strip-5 {
   --strip-stain: var(--color-accent);
+}
+
+.strip-6 {
+  --strip-stain: var(--color-ink-2);
 }
 
 /* Product cards */

@@ -48,7 +48,7 @@ export const homeCopy = {
   carouselPrevious: { en: "Previous image", zh: "上一张" },
   carouselNext: { en: "Next image", zh: "下一张" },
   carouselTarget: { en: "Go to image", zh: "切换图片" },
-  collectionsTitle: { en: "Five collections", zh: "五大系列" },
+  collectionsTitle: { en: "Six collections", zh: "六大系列" },
   selectedTitle: { en: "Selected objects", zh: "精选单品" },
   statement: {
     en: "The useful object first. The ornament can wait.",
